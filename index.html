@@ -1,0 +1,579 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="Free Fire — Packs digitais de configuração, sensibilidade, HUD e acessibilidade para personalizar sua jogabilidade.">
+
+    <title>FREE FIRE — Packs e Configurações</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+<!-- FUNDO DE FOGO — TELAS 02 E 03 -->
+<div class="fire-background" aria-hidden="true">
+    <video autoplay muted loop playsinline preload="auto">
+        <source src="assets/videos/fogo.mp4" type="video/mp4">
+    </video>
+    <div class="fire-background-overlay"></div>
+    
+</div>
+
+
+    <!-- CABEÇALHO -->
+
+    <header class="header">
+
+        <a href="#inicio" class="logo">FREE<span>FIRE</span></a>
+
+        <span class="header-caption">CONFIGURAÇÕES • PACKS DIGITAIS</span>
+
+        <button
+            class="menu-button"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="menu-overlay">
+
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </header>
+
+
+    <!-- MENU -->
+
+    <nav class="menu-overlay" id="menu-overlay" aria-hidden="true">
+
+        <span class="menu-caption">NAVEGAÇÃO</span>
+
+        <a href="#inicio">01 <span>Início</span></a>
+        <a href="#informacoes">02 <span>Informações</span></a>
+        <a href="#produtos">03 <span>Nossos packs</span></a>
+
+        <span class="menu-footer">FREE FIRE • EXPERIÊNCIA DIGITAL</span>
+
+    </nav>
+
+
+    <main>
+
+        <!-- ETAPA 01 — INÍCIO -->
+
+        <section class="hero" id="inicio">
+
+            <video class="hero-video" autoplay muted loop playsinline preload="auto">
+
+                <source src="assets/videos/capa.mp4" type="video/mp4">
+
+                Seu navegador não suporta vídeos HTML5.
+
+            </video>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="eyebrow">SUA JOGABILIDADE. SUAS REGRAS.</span>
+
+                <h1>
+                    BEYOND<br>
+                    THE <span>LIMITS.</span>
+                </h1>
+
+                <p>
+                    Configurações personalizadas para quem busca
+                    mais controle, conforto e precisão no Free Fire.
+                </p>
+
+                <a href="#produtos" class="main-button">
+                    CONHECER OS PACKS
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="hero-footer">
+
+                <span>DESLIZE PARA CONTINUAR</span>
+                <span>01 / 03</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ETAPA 02 — INFORMAÇÕES -->
+
+        <section class="information" id="informacoes">
+
+            <div class="section-heading">
+
+                <span class="eyebrow"></span>
+
+                <h2>
+                    TUDO QUE VOCÊ<br>
+                    <span>PRECISA SABER.</span>
+                </h2>
+
+                <p>
+                    Entenda como funcionam nossos packs
+                    e como receber sua compra.
+                </p>
+
+            </div>
+
+
+            <!-- AVISO IMPORTANTE -->
+
+            <div class="important-notice">
+
+                <div class="notice-heading">
+
+                    <span class="notice-symbol">!</span>
+
+                    <div>
+
+                        <span class="notice-label">ATENÇÃO • LEIA ANTES DE COMPRAR</span>
+
+                        <h3>AVISO IMPORTANTE</h3>
+
+                    </div>
+
+                </div>
+
+                <div class="notice-content">
+
+                    <p>
+                        Os packs são produtos digitais com configurações
+                        e orientações para personalizar sua experiência
+                        no Free Fire.
+                    </p>
+
+                    <p>
+                        Os ajustes podem variar de acordo com o aparelho,
+                        a versão do jogo e a preferência de cada jogador.
+                        Não prometemos resultados automáticos ou vantagens garantidas.
+                    </p>
+
+                    <p>
+                        Não comercializamos hacks, cheats ou ferramentas
+                        de alteração indevida do jogo.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- COMO FUNCIONA -->
+
+            <div class="purchase-information">
+
+                <div class="block-heading">
+
+                    <span class="eyebrow">COMPRA SIMPLES E DIGITAL</span>
+
+                    <h3>
+                        COMO VOCÊ<br>
+                        RECEBE SEU PACK?
+                    </h3>
+
+                </div>
+
+                <div class="purchase-grid">
+
+                    <article class="purchase-step">
+
+                        <span class="step-number">01</span>
+
+                        <div>
+
+                            <h4>Escolha seu pack</h4>
+
+                            <p>
+                                Explore os produtos disponíveis e escolha
+                                a configuração que deseja.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="purchase-step">
+
+                        <span class="step-number">02</span>
+
+                        <div>
+
+                            <h4>Realize o pagamento</h4>
+
+                            <p>
+                                Finalize seu pedido pelos meios de
+                                pagamento disponíveis no checkout.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="purchase-step">
+
+                        <span class="step-number">03</span>
+
+                        <div>
+
+                            <h4>Receba por e-mail</h4>
+
+                            <p>
+                                Após a confirmação do pagamento,
+                                você receberá as instruções e o acesso
+                                ao produto digital no e-mail informado.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- PAGAMENTO E ENTREGA -->
+
+            <div class="delivery-panel">
+
+                <div class="delivery-heading">
+
+                    <span class="eyebrow">PAGAMENTO E ENTREGA</span>
+
+                    <h3>
+                        TUDO DIGITAL.<br>
+                        SEM COMPLICAÇÃO.
+                    </h3>
+
+                </div>
+
+                <div class="delivery-grid">
+
+                    <article class="delivery-detail">
+
+                        <span class="delivery-icon">R$</span>
+
+                        <div>
+
+                            <h4>Pagamento seguro</h4>
+
+                            <p>
+                                As formas de pagamento disponíveis
+                                serão apresentadas no checkout.
+                            </p>
+
+                            <div class="payment-methods">
+
+                                <span>PIX</span>
+                            
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="delivery-detail">
+
+                        <span class="delivery-icon">@</span>
+
+                        <div>
+
+                            <h4>Entrega por e-mail</h4>
+
+                            <p>
+                                Informe seu endereço corretamente para
+                                receber os dados de acesso e as instruções.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="delivery-detail">
+
+                        <span class="delivery-icon">!</span>
+
+                        <div>
+
+                            <h4>Confira sua caixa de entrada</h4>
+
+                            <p>
+                                Caso não encontre a mensagem, verifique
+                                também as pastas de spam e promoções.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHAMADA PARA OS PRODUTOS -->
+
+            <div class="information-cta">
+
+                <p>PRONTO PARA ENCONTRAR SUA CONFIGURAÇÃO?</p>
+
+                <a href="#produtos" class="main-button">
+                    EXPLORAR PACKS <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ETAPA 03 — PACKS -->
+
+        <section class="products" id="produtos">
+
+            <div class="products-heading">
+
+                <span class="eyebrow">03 — FREE FIRE COLLECTION</span>
+
+                <h2>
+                    ESCOLHA SUA<br>
+                    <span>CONFIGURAÇÃO.</span>
+                </h2>
+
+                <p>
+                    Encontre o pack ideal para seu estilo de jogo.
+                </p>
+
+            </div>
+
+
+            <!-- PRODUTOS -->
+
+            <div class="product-grid">
+
+
+                <!-- PRODUTO 01 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/images/ffcoringa.jpeg"
+                            alt="Pack FF Sensitivity"
+                            loading="lazy">
+
+                        <span class="product-number">01</span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">ESSENCIAL</span>
+
+                        <h3>FF Sensitivity</h3>
+
+                        <p>
+                            Ajustes de sensibilidade para personalizar seus controles.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>R$ 19,90</strong>
+
+                            <a href="SEU-LINK-DE-COMPRA-01" class="buy-button">
+                                ADQUIRIR ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUTO 02 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/images/ffninja.jpeg"
+                            alt="Pack FF HUD"
+                            loading="lazy">
+
+                        <span class="product-number">02</span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">DESTAQUE</span>
+
+                        <h3>FF HUD</h3>
+
+                        <p>
+                            Organização e personalização dos controles na tela.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>R$ 29,90</strong>
+
+                            <a href="SEU-LINK-DE-COMPRA-02" class="buy-button">
+                                ADQUIRIR ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUTO 03 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/images/fflacasa.jpeg"
+                            alt="Pack FF Access"
+                            loading="lazy">
+
+                        <span class="product-number">03</span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">PERSONALIZAÇÃO</span>
+
+                        <h3>FF Access</h3>
+
+                        <p>
+                            Orientações e ajustes de acessibilidade e conforto.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>R$ 35,00</strong>
+
+                            <a href="SEU-LINK-DE-COMPRA-03" class="buy-button">
+                                ADQUIRIR ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUTO 04 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/images/ffsamu.jpeg"
+                            alt="Pack FF Complete"
+                            loading="lazy">
+
+                        <span class="product-number">04</span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">COMPLETO</span>
+
+                        <h3>FF Complete</h3>
+
+                        <p>
+                            Um conjunto de configurações e orientações em um só pack.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>R$ 49,90</strong>
+
+                            <a href="SEU-LINK-DE-COMPRA-04" class="buy-button">
+                                ADQUIRIR ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <p class="products-disclaimer">
+
+                Produtos digitais. Consulte a descrição de cada pack
+                para conhecer o conteúdo, os requisitos e as instruções
+                de utilização.
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <a href="#inicio" class="logo">FREE<span>FIRE</span></a>
+
+        <p>CONFIGURE SUA EXPERIÊNCIA.</p>
+
+        <span class="footer-copy">
+            © 2026 — TODOS OS DIREITOS RESERVADOS.
+        </span>
+
+        <span class="footer-copy">
+            ESTE É UM PROJETO INDEPENDENTE E NÃO É AFILIADO À GARENA.
+        </span>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
